@@ -1,6 +1,7 @@
 # Welcome to Rad.io 😃 📻 🎶 
 
-## Project
+## Project Description
+The purpose of the project is to develop a fast, interactive, and user-friendly online radio application that works on both web and mobile platforms.
 
 ## Team Members
 * Mehmet BİLGİÇ c1611009@student.cankaya.edu.tr
