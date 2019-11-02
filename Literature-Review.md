@@ -20,7 +20,7 @@ Our application is for mobile and web platforms....
 
 ### 2.1 Mobile Platform
 
-The radio application for the mobile platform will include mobile services as well as mobile application development framework for the UI which will be programmed using Dart. The framework used to develop the mobile app hUI is Flutter.
+The radio application for the mobile platform will include mobile services as well as mobile application development framework for the UI which will be programmed using Dart. The framework used to develop the mobile app UI is Flutter.
 
 What is flutter ?
 Flutter is a cross-platform mobile application development framework for iOS and Android that uses Dart as a programming language.
