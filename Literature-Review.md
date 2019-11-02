@@ -16,6 +16,7 @@ According to XappMedia [2] research, mobile radio has oblivious strong trends in
 * over $4 billion profit only by advertising (subscription is not included).
 
 ## 2. The Application
+Our application is for mobile and web platforms....
 
 ### 2.1 Mobile Platform
 
