@@ -15,8 +15,19 @@ According to XappMedia [2] research, mobile radio has oblivious strong trends in
 * 67% of all music listeners access streaming services weekly.
 * over $4 billion profit only by advertising (subscription is not included).
 
-## 2. The Application
-Our application is for mobile and web platforms....
+## 2. The Rad.io Application
+We have come a long way since the old radios.In radios(AM/FM) use signals to recognize the particular waves for broadcast and users need to have device to listen to it.With the development of technology, usage of old radios have decreased , but the logic behind the radio is the same:transmitting signals through the air.
+Today's technology gives us a opportunity to listen to radio without any extra device.And we can develope application about radio and our aim is to do that.
+
+Our application will be for mobile and web platform.In Rad.io app, users will be able to listen to live radio broadcasts and chat each other.Those are the main features for our application.Also this app will include many features ,some of them:
+    1. Membership:
+        * Users have to log in this app to listen to broadcasts and chat with other users.
+    
+    2. Live Surveys:
+        * Users can vote the songs.
+
+    3. Adding songs to Spotify:
+        * If users like the songs they listened to, they can add songs to their Spotify pressing "like" button.
 
 ### 2.1 Mobile Platform
 
