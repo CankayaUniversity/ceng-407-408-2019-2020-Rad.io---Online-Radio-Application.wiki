@@ -42,7 +42,7 @@ To develop Flutter applications, you will need an IDE apparently, some examples 
  
 
 ### 2.2 Web Platform
-##What is Django?
+ ## What is Django?
 
 Django is a free and open source web application framework written in Python. A framework is nothing more than a collection of modules that make development easier. They are grouped together, and allow you to create applications or websites from an existing source, instead of from scratch.
 
