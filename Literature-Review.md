@@ -61,7 +61,7 @@ The radio application for web platform will include web services to allow radio 
 
 Django is a free and open source web application framework written in Python. A framework is nothing more than a collection of modules that make development easier. They are grouped together, and allow you to create applications or websites from an existing source, instead of from scratch.
 
-This is how websites - even simple ones designed by a single person - can still include advanced functionality like authentication support, management and admin panels, contact forms, comment boxes, file upload support, and more. In other words, if you were creating a website from scratch you would need to develop these components yourself. By using a framework instead, these components are already built, you just need to configure them properly to match your site.
+This is how websites - even simple ones designed by a single person - can still include advanced functionality like authentication support, management and admin panels, contact forms, comment boxes, file upload support, and more. In other words, if you were creating a website from scratch you would need to develop these components yourself. By using a framework instead, these components are already built, you just need to configure them properly to match your site.[3]
 
 ### 3. Expected problems and alternative solutions<a name="expected"></a>
 
@@ -71,3 +71,5 @@ This is how websites - even simple ones designed by a single person - can still 
 [1] https://en.m.wikipedia.org/wiki/Internet_radio
 
 [2] https://xappmedia.com/wp-content/uploads/2015/01/Internet-Radio-Trends-Report-2015_january.pdf
+
+[3] https://www.pythonforbeginners.com/learn-python/what-is-django/
