@@ -8,10 +8,10 @@
 * [Expected Problems and Alternative Solutions](#expected)
 * [Conclusion](#conclusion)
 * [Reference](#reference)
-#### Abstract<a name="abstract"></a>
+### Abstract<a name="abstract"></a>
 The internet usage has grown rapidly over the years and radio stations wanted to keep and increase it's user base so, online radios became a thing. This new medium comes with new advantages, such as analyzing the listening audience's demographics; active user count, age, gender, geolocation, behavior (is it previous user or new user), user agent info, music taste and so on. Data like this allows online radio to give much more quality content, targeted advertising. By this way, online radio attracts more users and keeps the current user. Along with good sides, online radio brings its technical difficulties like keep the server uptime to maximum, balance the incoming traffic. Luckily there are technologies and methods to overcome this issues for instance using reverse proxy servers with multiple backend servers. 
 
-#### 1. Introduction<a name="introduction"></a>
+### 1. Introduction<a name="introduction"></a>
 
 Internet radio (also web radio, net radio, streaming radio, e-radio, IP radio, online radio) is a digital audio service transmitted via the Internet. Broadcasting on the Internet is usually referred to as webcasting since it is not transmitted broadly through wireless means. It can either be used as a stand-alone device running through the internet, or as a software running through a single computer [1]. Internet radio is being evolved day by day, new features are being added and new researches have been developed.  It is these advancements in wireless telephony and other devices that led us to radio becoming the broadcasting medium we enjoy today. Radio as a broadcasting medium brought with it important cultural consequences that must be considered when examining the future of radio in today’s context. 
 
@@ -25,7 +25,7 @@ According to XappMedia [2] research, mobile radio has oblivious strong trends in
 * 67% of all music listeners access streaming services weekly.
 * over $4 billion profit only by advertising (subscription is not included).
 
-#### 2. The Rad.io Application<a name="application"></a>
+### 2. The Rad.io Application<a name="application"></a>
 We have come a long way since the old radios.In radios(AM/FM) use signals to recognize the particular waves for broadcast and users need to have device to listen to it.With the development of technology, usage of old radios have decreased , but the logic behind the radio is the same:transmitting signals through the air.
 Today's technology gives us a opportunity to listen to radio without any extra device.And we can develope application about radio and our aim is to do that.
 
@@ -40,7 +40,7 @@ Our application will be for mobile and web platform.In Rad.io app, users will be
     3. Adding songs to Spotify:
         * If users like the songs they listened to, they can add songs to their Spotify pressing "like" button.
 
-##### 2.1 Mobile Platform<a name="mobile"></a>
+#### 2.1 Mobile Platform<a name="mobile"></a>
 
 The radio application for the mobile platform will include mobile services as well as a mobile application development framework for the UI which will be programmed using Dart. The framework used to develop the mobile app UI is Flutter.
 
@@ -51,7 +51,7 @@ Flutter is a cross-platform mobile application development framework developed b
 To develop Flutter applications, you will need an IDE apparently, some examples for Flutter IDEs are Visual Studio Code, IntelliJ, Andriod Studio, etc.. Such IDEs work on developing Android applications only, unfortunately, as for iOS development, we will need to have a Macintosh device to be able to develop a mobile application for iOS. iOS devices need Xcode IDE which is only available on Mac devices. In addition, other tools will be needed like Xcode simulator and Android emulator to display the UI of the mobile applications. 
  
 
-##### 2.2 Web Platform<a name="web"></a>
+#### 2.2 Web Platform<a name="web"></a>
 
 The radio application for web platform will include web services to allow radio broadcasting among listeners as well as a web application webpage which will be coded using Django as our back-end and as for the front-end we will use HTML,CSS,Bootystrap, and other frameworks & libraries needed for the design.
 
@@ -61,11 +61,11 @@ Django is a free and open source web application framework written in Python. A 
 
 This is how websites - even simple ones designed by a single person - can still include advanced functionality like authentication support, management and admin panels, contact forms, comment boxes, file upload support, and more. In other words, if you were creating a website from scratch you would need to develop these components yourself. By using a framework instead, these components are already built, you just need to configure them properly to match your site.
 
-#### 3. Expected problems and alternative solutions<a name="expected"></a>
+### 3. Expected problems and alternative solutions<a name="expected"></a>
 
-#### 4. Conclusion<a name="conclusion"></a>
+### 4. Conclusion<a name="conclusion"></a>
 
-#### 5. Reference<a name="reference"></a>
+### 5. Reference<a name="reference"></a>
 [1] https://en.m.wikipedia.org/wiki/Internet_radio
 
 [2] https://xappmedia.com/wp-content/uploads/2015/01/Internet-Radio-Trends-Report-2015_january.pdf
