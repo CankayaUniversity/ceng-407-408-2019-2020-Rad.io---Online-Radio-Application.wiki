@@ -1,6 +1,6 @@
 # Literature Review
 ## Table of Contents
-* [Absttract](#abstract)
+* [Abstract](#abstract)
 * [Introduction](#introduction)
 * [The Rad.io Application](#application)
     1. [Mobile Platform](#mobile)
