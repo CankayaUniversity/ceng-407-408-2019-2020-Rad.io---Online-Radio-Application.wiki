@@ -4,7 +4,9 @@
 * [Introduction](#introduction)
 * [The Rad.io Application](#application)
     1. [Mobile Platform](#mobile)
+        * [What is Django](#django)
     2. [Web Platform](#web)
+        * [What is Flutter](#flutter)
 * [Expected Problems and Alternative Solutions](#expected)
 * [Conclusion](#conclusion)
 * [Reference](#reference)
@@ -44,7 +46,7 @@ Our application will be for mobile and web platform.In Rad.io app, users will be
 
 The radio application for the mobile platform will include mobile services as well as a mobile application development framework for the UI which will be programmed using Dart. The framework used to develop the mobile app UI is Flutter.
 
-#### What is flutter ?
+#### What is flutter ?<a name="flutter"></a>
 
 Flutter is a cross-platform mobile application development framework developed by Google that can be used for iOS and Android and is programmed using Dart programming language. 
 
@@ -55,7 +57,7 @@ To develop Flutter applications, you will need an IDE apparently, some examples 
 
 The radio application for web platform will include web services to allow radio broadcasting among listeners as well as a web application webpage which will be coded using Django as our back-end and as for the front-end we will use HTML,CSS,Bootystrap, and other frameworks & libraries needed for the design.
 
-#### What is Django?
+#### What is Django?<a name="django"></a>
 
 Django is a free and open source web application framework written in Python. A framework is nothing more than a collection of modules that make development easier. They are grouped together, and allow you to create applications or websites from an existing source, instead of from scratch.
 
