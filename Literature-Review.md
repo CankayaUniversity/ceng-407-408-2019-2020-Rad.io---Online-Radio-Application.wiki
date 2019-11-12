@@ -65,6 +65,38 @@ This is how websites - even simple ones designed by a single person - can still 
 
 ### 3. Expected problems and alternative solutions<a name="expected"></a>
 
+Since we will work for both mobile and web platforms, we may encounter different problems. 
+
+## Server Downtime
+
+# What is downtime?
+
+Downtime refers to periods of time during which a computer system, server or network is shut off or unavailable for use. 
+
+# What causes downtime?
+
+1. Human Error
+Various studies over the last several years have placed human error as  most frequent causes of server downtime. Whether through accident or negligence, many of the highest profile service outages of the last few years can be directly traced back to human error. 
+
+2. Cyberattack
+One of the high-profile downtime causes, cyberattacks usually make big headlines when they occur. Network vulnerabilities create opportunities for hackers to infiltrate systems, allowing them to steal data, shut down applications, and lock out users with ransomware. Even if a system is relatively secure, it may still be vulnerable to a distributed denial of service (DDoS) attack that can paralyze and crash servers that aren’t prepared to withstand the traffic spike.
+
+3. Equipment Failure
+Sometimes equipment just breaks. It’s an unpleasant truth, but data center physical infrastructure is always vulnerable to failure of some kind, making it one of the leading causes of downtime.
+
+4. Software Failure
+Although less common than hardware failures, network systems are only as effective as the software they’re running. When operating systems are updated with patches that haven’t gone through proper testing, entire applications can become corrupted and bring networks screeching to a halt. However, outdated software is often just as problematic because it lacks current security measures or drivers to keep high traffic networks up and running.
+
+## Stream Delays
+
+# What is stream delay?
+
+Stream delay is synchronization problem between streamer and stream. If sound outs from the source later than streamers speech, it is a delay.
+
+# What causes stream delays?
+
+In radio and television, broadcast delay is an intentional delay when broadcasting live material. Such a delay may be short (often seven seconds) to prevent mistakes or unacceptable content from being broadcast. Longer delays lasting several hours can also be introduced so that the material is aired at a later scheduled time (such as the prime time hours) to maximize viewership. Tape delays lasting several hours can also be edited down to remove filler material or to trim a broadcast to the network's desired run time for a broadcast slot, but this isn't always the case. [4]
+
 ### 4. Conclusion<a name="conclusion"></a>
 
 ### 5. Reference<a name="reference"></a>
@@ -73,3 +105,5 @@ This is how websites - even simple ones designed by a single person - can still 
 [2] https://xappmedia.com/wp-content/uploads/2015/01/Internet-Radio-Trends-Report-2015_january.pdf
 
 [3] https://www.pythonforbeginners.com/learn-python/what-is-django/
+
+[4] https://en.wikipedia.org › wiki › Broadcast_delay
