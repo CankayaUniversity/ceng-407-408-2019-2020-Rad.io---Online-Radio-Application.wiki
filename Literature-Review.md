@@ -55,7 +55,7 @@ To develop Flutter applications, you will need an IDE apparently, some examples 
 
 #### 2.2 Web Platform<a name="web"></a>
 
-The radio application for web platform will include web services to allow radio broadcasting among listeners as well as a web application webpage which will be coded using Django as our back-end and as for the front-end we will use HTML,CSS,Bootystrap, and other frameworks & libraries needed for the design.
+The radio application for web platform will include web services to allow radio broadcasting among listeners as well as a web application webpage which will be coded using Django as our back-end and as for the front-end we will use HTML,CSS,Bootstrap, and other frameworks & libraries needed for the design.
 
 #### What is Django?<a name="django"></a>
 
