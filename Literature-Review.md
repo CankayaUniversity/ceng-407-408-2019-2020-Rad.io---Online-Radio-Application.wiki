@@ -97,13 +97,15 @@ Although less common than hardware failures, network systems are only as effecti
 
 ### What is stream delay?
 
-Stream delay is synchronization problem between streamer and stream. If sound outs from the source later than streamers speech, it is a delay.
+Stream delay is synchronization problem between streamer and stream. If sound outs from the source later than streamer's speech, it is a delay.
 
 ### What causes stream delays?
 
 In radio and television, broadcast delay is an intentional delay when broadcasting live material. Such a delay may be short (often seven seconds) to prevent mistakes or unacceptable content from being broadcast. Longer delays lasting several hours can also be introduced so that the material is aired at a later scheduled time (such as the prime time hours) to maximize viewership. Tape delays lasting several hours can also be edited down to remove filler material or to trim a broadcast to the network's desired run time for a broadcast slot, but this isn't always the case. [4]
 
 ## 4. Conclusion<a name="conclusion"></a>
+
+Nowadays, internet radio concept is getting more popular than analog radio concept because of the technology. Nearly, everyone have internet connection with themselves all day long and they can reach internet easier. Having an innovative infrastructure for an internet radio might be advantageous for us in the radio sector. For using this advantage as a chance, we are developing a internet radio with a different point of view. At the end of the day, main components from the analog radio and innovative ideas from computer and multimedia technologies will lead our project.
 
 ## 5. Reference<a name="reference"></a>
 [1] https://en.m.wikipedia.org/wiki/Internet_radio
