@@ -28,11 +28,11 @@ The main objective of this project is to allow a fast access, user-friendly appl
 
 ## UML Use Case Diagram
 
-<img src ="UML/classdiagram.png" width="100">
+![](UML/use-casediagram.png)
 
 ## UML Class Diagrams
 
-![](UML/Screen Shot 2019-11-29 at 4.10.06 PM.png)
+![](UML/classdiagram.png)
 
 ## UI Sketches
 
