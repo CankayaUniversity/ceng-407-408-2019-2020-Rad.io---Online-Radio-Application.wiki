@@ -28,7 +28,7 @@ The main objective of this project is to allow a fast access, user-friendly appl
 
 ## UML Use Case Diagram
 
-![](UML/use-casediagram.png)
+![](ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/UML/use-casediagram.png)
 
 ## UML Class Diagrams
 
