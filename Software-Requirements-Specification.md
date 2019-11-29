@@ -28,11 +28,11 @@ The main objective of this project is to allow a fast access, user-friendly appl
 
 ## UML Use Case Diagram
 
-ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/UML/Screen Shot 2019-11-29 at 1.28.20 AM.png
+![UML/Screen Shot 2019-11-29 at 1.28.20 AM.png]
 
 ## UML Class Diagrams
 
-UML/Screen Shot 2019-11-29 at 4.10.06 PM.png
+![UML/Screen Shot 2019-11-29 at 4.10.06 PM.png]
 
 
 ## UI Sketches
