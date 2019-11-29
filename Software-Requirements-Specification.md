@@ -28,7 +28,7 @@ The main objective of this project is to allow a fast access, user-friendly appl
 
 ## UML Use Case Diagram
 
-![UML/Screen Shot 2019-11-29 at 1.28.20 AM.png]
+<img src ="UML/Screen Shot 2019-11-29 at 1.28.20 AM.png" width="100">
 
 ## UML Class Diagrams
 
