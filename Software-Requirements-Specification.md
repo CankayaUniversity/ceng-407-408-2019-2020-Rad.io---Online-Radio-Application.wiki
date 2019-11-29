@@ -10,29 +10,39 @@
 * [Key use cases](#key-use-cases)
 * [Architecture](#architecture)
 
-## Vision Statement:
+## Introduction
+
+This document provides detailed information about the requirements of the radio system softwares. It will include the purpose and scope regarding the project. As well as designs and detailed description of the system for both mobile and web platforms.
+
+## Vision Statement
 
 We aimed to develop a fast, interactive, and user-friendly online radio application that works on both web and mobile platforms. Our platform will use modern solutions and functionalities such as analyzing the audience and improving our user experience based on it. Minimalist and responsive design to improve usability. Scalable server infrastructure to handle the incoming traffic using modern solutions.
 
 ## Feature List
 
 
-## Domain Analysis:
+## Domain Analysis
+
+The main objective of this project is to allow a fast access, user-friendly application for radio users/listeners as they listen to the live radio broadcast station. Users have the opportunity to become a Rad.io member by signing up to the website/mobile application for free. By being a Rad.io member, you will have many more features like joining our live chat while streaming where you can connect and communicate with other Rad.io members or even with our Rad.io host! We will also be having spotify integration for music lovers where you can use your spotify accounts to listen and recommend your favorite songs to others and so more other features.
 
 
-## UML Use Case Diagram:
+## UML Use Case Diagram
+
+UML/Screen Shot 2019-11-29 at 1.28.20 AM.png
 
 
-## UML Class Diagrams:
+## UML Class Diagrams
+
+UML/Screen Shot 2019-11-29 at 4.10.06 PM.png
 
 
-## UI Sketches:
+## UI Sketches
 
 
-## Key use-cases:
+## Key use-cases
 
 
-## Architecture:
+## Architecture
 
 We propose a web and mobile application. Our mobile part will use Flutter and backend will use Django framework which is high-level Python Web framework that encourages rapid development and clean, pragmatic design, and PostgreSQL as relational database management system, and we will deploy our application behind Nginx in cloud a platform.
 
@@ -40,7 +50,7 @@ Backend:
 * Python, Django
 
 Mobile:
-* Flutter
+* Flutter, Android Studio, Xcode
 
 Frontend:
 * Bootstrap, Materialize CSS
