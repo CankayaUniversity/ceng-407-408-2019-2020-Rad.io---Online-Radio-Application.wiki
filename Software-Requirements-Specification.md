@@ -25,14 +25,13 @@ We aimed to develop a fast, interactive, and user-friendly online radio applicat
 
 The main objective of this project is to allow a fast access, user-friendly application for radio users/listeners as they listen to the live radio broadcast station. Users have the opportunity to become a Rad.io member by signing up to the website/mobile application for free. By being a Rad.io member, you will have many more features like joining our live chat while streaming where you can connect and communicate with other Rad.io members or even with our Rad.io host! We will also be having spotify integration for music lovers where you can use your spotify accounts to listen and recommend your favorite songs to others and so more other features.
 
-
 ## UML Use Case Diagram
 
-![](ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/UML/use-casediagram.png)
+![Use case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/UML/use-casediagram.png)
 
 ## UML Class Diagrams
 
-![](UML/classdiagram.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/UML/classdiagram.png)
 
 ## UI Sketches
 
