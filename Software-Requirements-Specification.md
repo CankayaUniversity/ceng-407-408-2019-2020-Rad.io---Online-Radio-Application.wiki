@@ -32,8 +32,7 @@ The main objective of this project is to allow a fast access, user-friendly appl
 
 ## UML Class Diagrams
 
-![UML/Screen Shot 2019-11-29 at 4.10.06 PM.png]
-
+![](UML/Screen Shot 2019-11-29 at 4.10.06 PM.png)
 
 ## UI Sketches
 
