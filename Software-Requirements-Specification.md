@@ -35,6 +35,7 @@ The main objective of this project is to allow a fast access, user-friendly appl
 
 ## UI Sketches
 
+![UI](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/Rad.io_ui2.jpg)
 
 ## Key use-cases
 * ### Membership Use Cases:
