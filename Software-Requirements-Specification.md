@@ -20,6 +20,8 @@ We aimed to develop a fast, interactive, and user-friendly online radio applicat
 
 ## Feature List
 
+* We'll be using SAM2 as mixer. Admin(streamer) will use this dj mixer for streams. Admin can add playlists, add songs, talk with listeners, change the voice etc.
+
 * We'll be implementing a stream player. Both registered and unregistered users of application can listen streams. 
 
 * Our log in system will have e-mail verification.
