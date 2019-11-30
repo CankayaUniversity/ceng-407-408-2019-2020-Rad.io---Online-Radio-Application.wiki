@@ -37,7 +37,7 @@ The main objective of this project is to allow a fast access, user-friendly appl
 
 
 ## Key use-cases
-* # Membership Use Cases:
+* ##Membership Use Cases:
  
   * User Registration
   * User Agreement
@@ -46,7 +46,7 @@ The main objective of this project is to allow a fast access, user-friendly appl
   * Login Failed
   * Change Password
 
-## Brief Description:
+### Brief Description:
   Using this application requires an accout.If users don't have an accout they can create an account by bressing "Sign 
   in" button.Users who want to use the Rad.io aplication, has to creat an account to use main features like listening live 
   broadcast and chat with other users.
