@@ -20,6 +20,26 @@ We aimed to develop a fast, interactive, and user-friendly online radio applicat
 
 ## Feature List
 
+* We'll be implementing a stream player. Both registered and unregistered users of application can listen streams. 
+
+* Our log in system will have e-mail verification.
+ 
+* We’ll be implementing live chat system. Both registered and unregistered users can read the chat, but just registered users can write to the chat.
+
+* We'll be implementing song recommendation algorithm which based on users' likes or dislikes for songs.
+
+* We’ll be adding a choice for Spotify registration. When a user logs in with Spotify, they can add songs to their playlists.
+
+* Users will be able to make changes and see song recommendations from his/her profile settings page.
+
+* We'll be implementing a live survey system. Admin(Streamer) can share a live survey with multiple choices at live stream time.
+
+* (optional) We’ll be implementing a event recommendation system according to the location of the user. We will send notifications to user when an event is close.
+
+* (optional) We’ll be implementing a talking system(voice chat) between admin(streamer) and user(listener). When admin wants, he/she can invite user for talk. 
+
+* (optional) We’ll be gathering user analytics for system improvements (For example: Age, gender, profession)
+
 
 ## Domain Analysis
 
