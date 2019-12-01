@@ -71,8 +71,12 @@ The main objective of this project is to allow a fast access, user-friendly appl
 
 ### Brief Description:
   Using this application requires an accout.If users don't have an accout they can create an account by pressing "Sign 
-  in" button.Users who want to use the Rad.io application, has to creat an account to use main features like listening live 
-  broadcast and chat with other users.
+  in" button.Users who want to use the Rad.io application, has to creat an account to use main features like listening 
+  live broadcast and chat with other users.........
+.
+.
+.
+.
   
 
 
