@@ -89,7 +89,7 @@ The use-case diagram shows us the web pages that the user and radio host can acc
 ## Key use-cases
 * ### Membership Use Case:
  
-  * User Registration
+  * User Registration(Normal or with Spotify)
   * User Agreement
   * Login
   * Check Information About User
@@ -124,10 +124,24 @@ The use-case diagram shows us the web pages that the user and radio host can acc
   * Statistics
 
 ### Brief Description:
-  In Dashboard, users will be able to see the statistics ,announcements about site, musics, news and time of 
-  broadcasts.Also they will be able to know the results of the surveys that they voted or others's vote.
-  
+  In Dashboard, users will be able to see the statistics ,announcements about site, musics and time of 
+  broadcasts.Also they will be able to know the results of the surveys that they voted or others' vote.
 
+  
+* ### Host Use Case:
+
+   * Log in for Admin
+   * Star/stop broadcast
+   * Change Music
+   * Ban User
+   * Create/Delete Announcement
+   * Create Survey
+
+### Brief Description:
+   Admin of the system has to log in to make changes like adding/deleting announcements.He/she can arrange the time for 
+   broadcast and start/stop it.In broadcats there will be a chat for users.If some of users disrespect(or worse) to other 
+   users, admin will be able to ban those users.Also during broadcast or later admin will be able to create survey for 
+   songs, etc.
 
 ## Architecture
 
