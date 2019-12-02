@@ -76,7 +76,7 @@ Figure 1. Rad.io application Use case Diagram
 
 **Brief Description of Use Case Diagram**
 
-The use-case diagram shows us the web pages that the user and radio host can access. The user can register to the website to gain more features, non-members can also access the website but cannot have the extra features. As shown, when the user accesses the "Live Radio station page" he/she can see the features but cannot use them unless they are registered to the system. Non-members can read the live chat messages but won't able to chat with other members, they can see surveys but cannot participate, and so on.   
+The use-case diagram shows us the web pages that the user and radio host can access. The user can register to the website to gain more features, non-members can also access the website but cannot have the extra features. As shown, when the user accesses the "Live Radio station page" he/she can see the features but cannot use them unless they are registered to the system. Non-members can read the live chat messages but won't able to chat with other members, they can see surveys but cannot participate, and so on. The radio host has the opportunity to take control of actions and operations over the live chat, spotify integration, and online survey during live streaming of the station. 
 
 ## UML Class Diagrams
 
