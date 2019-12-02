@@ -100,7 +100,8 @@ The use-case diagram shows us the web pages that the user and radio host can acc
   Using this application requires an accout.If users don't have an accout they can create an account by pressing "Sign 
   in" button.Users who want to use the Rad.io application, has to create an account to use main feature like chat with 
   other users.
-     ### Step-By-Step Description:
+     
+    ### Step-By-Step Description:
      
      1)When users wants to use Rad.io app, first they need to download from App Store or Google Play Store.Also users can
        access Rad.io from the Web Platform.After reaching the app they can listen to broadcasts, view chat but have 
@@ -111,9 +112,21 @@ The use-case diagram shows us the web pages that the user and radio host can acc
        this to continue Rad.io app.
 
      3)After confirmation , users can use the full features of Rad.io app like chat with other users, adding songs to 
-       Spotify account(if they entered with the Spotify registration). 
+       Spotify account(if they entered with the Spotify registration).
+     
+     4)After registration, users can log in to the app but if they forget their password, they will be able to change 
+       password.
   
-* ### Membership Use Case:
+* ### Dashboard Use Case:
+  
+  * Annoucements
+  * Survey Result
+  * Statistics
+
+### Brief Description:
+  In Dashboard, users will be able to see the statistics ,announcements about site, musics, news and time of 
+  broadcasts.Also they will be able to know the results of the surveys that they voted or others's vote.
+  
 
 
 ## Architecture
