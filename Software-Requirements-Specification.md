@@ -49,29 +49,34 @@ The main objective of this project is to allow a fast access, user-friendly appl
 
 ## UML Use Case Diagram
 
-# Actor(s)
+**Actor(s)**
 User: The user is a person who download the application and uses it. For using the application, user must accept the Cookies once to allow identify users and save site login information. The user can register to the website to become a member of Rad.io to gain more features. The user must accept terms and conditions and must verify their account through email.
 
-# Stakeholder(s)
+**Stakeholder(s)**
 Project Advisor: The project advisor is responsible for delivering the project on time and on a given budget. They usually work together and guide the team that develops the project so that the goals in the project can be fulfilled correctly.
 
-The Project Manager's goals are; To follow the project and check if it is done as requested. To ensure that the risks and problems are properly handled. Working with the group to motivate them and give the necessary support.
+**The Project Manager's** goals are; To follow the project and check if it is done as requested. To ensure that the risks and problems are properly handled. Working with the group to motivate them and give the necessary support.
 
-Project Development Team: It is a team of people who design the project given by the project advisor according to the desired characteristics and who play an active role in the project by working together within the project.
+**Project Development Team**: It is a team of people who design the project given by the project advisor according to the desired characteristics and who play an active role in the project by working together within the project.
 
-The Project Development Team's goals are; To make the project timely and correctly. To be able to complete the project in accordance with the quality and rules as much as possible. [3]
+**The Project Development Team's** goals are; To make the project timely and correctly. To be able to complete the project in accordance with the quality and rules as much as possible. [3]
 
-User: The user is the person who will use the project after the project is finished. User is the person who gives an idea to the project developer about the needs of the project and be reference in the project development process. The User’s Goals are;
+**User**: The user is the person who will use the project after the project is finished. User is the person who gives an idea to the project developer about the needs of the project and be reference in the project development process. The User’s Goals are;
 
-Accessing the desired radio station in a fast way.
-Self entertaining by chatting with other members/radio host.
-Accessing spotify songs and sharing it among other members.
+* Accessing the desired radio station in a fast way.
+* Self entertaining by chatting with other members/radio host.
+* Accessing spotify songs and sharing it among other members.
 
-# Use Case Diagram
+**Use Case Diagram**
 Figure 1 presents a use case diagram for the Rad.io application. The system shows the operations that end users can perform.
 
 ![Use case Diagram](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/UML/use-casediagram.png)
+
 Figure 1. Rad.io application Use case Diagram
+
+**Brief Description of Use Case Diagram**
+
+The use-case diagram shows us the web pages that the user and radio host can access. The user can register to the website to gain more features, non-members can also access the website but cannot have the extra features. As shown, when the user accesses the "Live Radio station page" he/she can see the features but cannot use them unless they are registered to the system. Non-members can read the live chat messages but won't able to chat with other members, they can see surveys but cannot participate, and so on.   
 
 ## UML Class Diagrams
 
