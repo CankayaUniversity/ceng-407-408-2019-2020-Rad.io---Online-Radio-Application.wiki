@@ -87,7 +87,7 @@ The use-case diagram shows us the web pages that the user and radio host can acc
 ![UI](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/Rad.io_ui2.jpg)
 
 ## Key use-cases
-* ### Membership Use Cases:
+* ### Membership Use Case:
  
   * User Registration
   * User Agreement
@@ -98,14 +98,21 @@ The use-case diagram shows us the web pages that the user and radio host can acc
 
 ### Brief Description:
   Using this application requires an accout.If users don't have an accout they can create an account by pressing "Sign 
-  in" button.Users who want to use the Rad.io application, has to creat an account to use main features like listening 
-  live broadcast and chat with other users.........
-.
-.
-.
-.
-  
+  in" button.Users who want to use the Rad.io application, has to create an account to use main feature like chat with 
+  other users.
+    **** Step-By-Step Description:
+     1)When users wants to use Rad.io app, first they need to download from App Store or Google Play Store.Also users can
+       access Rad.io from the Web Platform.After reaching the app they can listen to broadcasts, view chat but have 
+       register to Rad.io for more features.
+     
+     2)In registration part user has to write their informations about themselves like username, e-mail, password 
+       etc.After writing e-mail , verification about registration will be sent to their e-mail address and user confirms 
+       this to continue Rad.io app.
 
+     3)After confirmation , users can use the full features of Rad.io app like chat with other users, adding songs to 
+       Spotify account(if they entered with the Spotify registration). 
+  
+* ### Membership Use Case:
 
 
 ## Architecture
@@ -127,6 +134,6 @@ Database:
 Deployment:
 * Docker, Google Cloud, Nginx
 
-##Reference 
+## Reference 
 
 [1] CankayaUniversity/ceng-407-408-2018-2019-Route-Finder <<Template>> https://github.com/CankayaUniversity/ceng-407-408-2018-2019-Route-Finder/wiki/Software-Requirements-Specification-(SRS)
