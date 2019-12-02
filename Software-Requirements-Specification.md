@@ -100,7 +100,8 @@ The use-case diagram shows us the web pages that the user and radio host can acc
   Using this application requires an accout.If users don't have an accout they can create an account by pressing "Sign 
   in" button.Users who want to use the Rad.io application, has to create an account to use main feature like chat with 
   other users.
-    **** Step-By-Step Description:
+     ### Step-By-Step Description:
+     
      1)When users wants to use Rad.io app, first they need to download from App Store or Google Play Store.Also users can
        access Rad.io from the Web Platform.After reaching the app they can listen to broadcasts, view chat but have 
        register to Rad.io for more features.
