@@ -103,7 +103,7 @@ The use-case diagram shows us the web pages that the user and radio host can acc
      
     ### Step-By-Step Description:
      
-     1)When users wants to use Rad.io app, first they need to download from App Store or Google Play Store.Also users can
+     1)When users want to use Rad.io app, first they need to download from App Store or Google Play Store.Also users can
        access Rad.io from the Web Platform.After reaching the app they can listen to broadcasts, view chat but have 
        register to Rad.io for more features.
      
