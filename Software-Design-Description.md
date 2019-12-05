@@ -11,15 +11,14 @@
 
 ## Introduction
 
-### Design Goals
+#### Design Goals 
 
-### Definitions, acronyms, and abbreviations
+#### Definitions, acronyms, and abbreviations
 
-### Overview
+#### Overview
 
 ## Proposed Software Architecture
 
 ## Subsystem Services
 
 ## Glossary
-
