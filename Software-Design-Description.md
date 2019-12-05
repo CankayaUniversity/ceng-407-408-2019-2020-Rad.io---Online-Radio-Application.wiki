@@ -2,7 +2,9 @@
 
 ## Table of Contents
 * [Introduction](#introduction)
-* [Current software architecture](#current-software-architecture)
+  * [Design Goals](#design-goals)
+  * [Definitions, acronyms, and abbreviations](#definitions)
+  * [Overview](#overview)
 * [Proposed software architecture](#proposed-software-architecture)
 * [Subsystem services](#subsystem-services)
 * [Glossary](#glossary)
