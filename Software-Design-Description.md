@@ -12,10 +12,15 @@
 ## Introduction
 
 #### Design Goals 
+***
+
 
 #### Definitions, acronyms, and abbreviations
+***
 
 #### Overview
+***
+
 
 ## Proposed Software Architecture
 
