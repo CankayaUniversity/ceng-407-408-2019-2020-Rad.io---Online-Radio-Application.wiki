@@ -12,7 +12,7 @@
 
 ## Introduction
 
-This document provides detailed information about the requirements of the radio system softwares. It will include the purpose and scope regarding the project. As well as designs and detailed description of the system for both mobile and web platforms.
+This document provides detailed information about the requirements of the radio system softwares. It will include the vision statement and domain analysis regarding the project. As well as designs and detailed description of the system for both mobile and web platforms.
 
 ## Vision Statement
 
