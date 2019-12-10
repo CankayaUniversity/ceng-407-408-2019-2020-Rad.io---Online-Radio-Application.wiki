@@ -46,3 +46,15 @@ Our system is working 7/24 we are proposing client-server application.
 ## Subsystem Services
 
 ## Glossary
+
+API: set of functions used by applications to communicate between other services.
+
+module: is a software component or part of a program that contains one or more routines.
+
+hashes: a salt is random data that is used as an additional input to a one-way function that "hashes" data, a password or passphrase. 
+
+services: is a software distribution model in which a third-party provider hosts applications and makes them available to customers over the Internet.
+
+subsystems: a self-contained system within a larger system.
+
+UI: User-interface
