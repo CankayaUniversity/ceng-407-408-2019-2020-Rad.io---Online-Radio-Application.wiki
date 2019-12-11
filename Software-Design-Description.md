@@ -11,15 +11,38 @@
 
 ## Introduction
 
-#### Design Goals 
-***
+This document provides detailed information about the requirements of the radio system softwares. It will include the vision statement and domain analysis regarding the project. As well as designs and detailed description of the system for both mobile and web platforms.
 
+### Vision Statement
 
-#### Definitions, acronyms, and abbreviations
-***
+We aimed to develop a fast, interactive, and user-friendly online radio application that works on both web and mobile platforms. Our platform will use modern solutions and functionalities such as analyzing the audience and improving our user experience based on it. Minimalist and responsive design to improve usability. Scalable server infrastructure to handle the incoming traffic using modern solutions.
 
-#### Overview
-***
+### Design Goals 
+
+The project is designed to be convenient, secured, helpful, and provides functionalities.
+
+Convenient: UI of the project will be as simple as possible. Users will use this application easily to find their intended web resource as well as it minimizes the amount of tabs and pages of the user.
+
+Security: application will have captcha system which is useful to prevent against login brute-force attacks with that even if the user has a simple password we are preventing attacker to find that out easily.
+
+Helpful: the application will be provided a helping service through email for users who have a report or a complain about an action and are free to ask and send an email whenever they want.  
+
+Functionality: application will include everything needed for the radio application. Users 
+have their freedom to become a member of the application as they get new features provided by the system. The application will include live radio streaming service, live chat, joining surveys, listening to missed live streams (podcasts) and listening to music through Spotify integration. 
+
+### Definitions, acronyms, and abbreviations
+
+Convenient: easy to use.
+
+Brute-force attack: a brute-force attack consists of an attacker submitting many passwords or passphrases with the hope of eventually guessing correctly.
+
+UI: User Interface.
+
+Tab: Marker used to select additional web page(s) that have been opened in the browser window.
+
+### Overview
+
+The Rad.io system provides people a basic and functional online radio broadcasting station with a convenient UI and new things to learn and fun timings with others.
 
 
 ## Proposed Software Architecture
