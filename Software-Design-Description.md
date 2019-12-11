@@ -2,6 +2,7 @@
 
 ## Table of Contents
 * [Introduction](#introduction)
+  * [Vision Statement](#vision-statement)
   * [Design Goals](#design-goals)
   * [Definitions, acronyms, and abbreviations](#definitions)
   * [Overview](#overview)
