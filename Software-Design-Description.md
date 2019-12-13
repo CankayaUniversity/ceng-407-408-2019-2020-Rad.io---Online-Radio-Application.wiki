@@ -6,6 +6,7 @@
   * [Design Goals](#design-goals)
   * [Definitions, acronyms, and abbreviations](#definitions)
   * [Overview](#overview)
+* [User Interface](#user-interface)
 * [Proposed software architecture](#proposed-software-architecture)
 * [Subsystem services](#subsystem-services)
 * [Glossary](#glossary)
@@ -45,6 +46,58 @@ Tab: Marker used to select additional web page(s) that have been opened in the b
 
 The Rad.io system provides people a basic and functional online radio broadcasting station with a convenient UI and new things to learn and fun timings with others.
 
+## User Interface
+
+### Overview of User Interface
+
+In this section of the document, layout of the pages are presented in below figures. From now on unregistered users will be referred as **U-user**, unregistered user will be referred as **R-user**, users which registered with Spotify will be referred as **S-user** and ‘**users**’ word will be using for all type of users.
+
+**Opening Page**
+
+![Opening](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/Opening_Page.jpeg)
+* The opening page has the information about the group.
+
+
+**Live Stream Page**
+
+![Live Stream](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/Live_Stream.jpeg)
+
+* The Live Stream Page is the interface that the users will play the song with play button. All users can make contact from contact window. R-users and S-users can like or dislike options for music recommendations. Also S-users can add the song to their playlist on Spotify. There is a live chat on the main page which is active at the on air time but U-users can not write on chat, they just can read the conversation.
+
+
+**Podcasts Page**
+
+![Podcast](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/Podcasts.jpeg)
+
+* The Podcasts Page includes records of old streams or special conversations about different topics. 
+
+
+**Events Page**
+
+![Events](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/Events.jpeg)
+
+* The Events Page shows the events or news about the weekly stream program. Users can read every new improvements from this page.
+
+
+**Sign Up Page**
+
+![SUp](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/Sign_Up.jpeg)
+
+* The Sign Up Page is for registration. New users can sign up from this page with their information. After a user logged in, this button will be inactive and show Profile Settings button.
+
+
+**Sign In Page**
+
+![SIn](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/Sign_In.jpeg)
+
+* The Sign In Page includes two different types of log in. First type is ‘Sign in with Spotify’. With this type, users can add the songs to their Spotify playlists. With second type they do not have this feature. Also, in this page there is a link to Sign Up Page and a button for users which forgets his/her password. After a user logged in, this button will be inactive and show his/her nickname.
+
+
+**Profile Settings Page**
+
+![Profile](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/Profile_Settings.jpeg)
+
+* Just S-users and R-users can access this page. It has music recommendations for S-users and R-users. Also they can change their passwords from this page
 
 ## Proposed Software Architecture
 
