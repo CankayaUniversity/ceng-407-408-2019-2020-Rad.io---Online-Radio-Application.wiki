@@ -72,20 +72,20 @@ Our software controls handled by used web-framework django.
 
 Our system is working 7/24 we are proposing client-server application.
 
-## Subsystem Services
+# Subsystem Services
   ## Subsystem Definition:
      The characteristics and components of a subsystem are defined to Model 204 by the system manager during a process 
       called subsystem definition. The defined options and components are stored in the system file CCASYS. Once a 
       subsystem has been defined, all Dictionary users can display the options and components through Dictionary.[1]
     
-    ### Subsystem Design Components:
+### Subsystem Design Components:
        During subsystem definition, the components listed below can be defined. These components impact various aspects 
         of subsystem design. The following table summarizes the required component designations.
     
-     ![](![image](https://user-images.githubusercontent.com/48567842/70824419-4b8cd280-1df3-11ea-8857-046bb2cff54e.png))
+     ![image](https://user-images.githubusercontent.com/48567842/70824419-4b8cd280-1df3-11ea-8857-046bb2cff54e.png)
     
     
-  ## Subsystem Procedures
+## Subsystem Procedures
      ### Types of subsystem procedures
          Subsystem development involves writing the collection of procedures that make up a subsystem. Subsystem 
          procedures can be categorized as one of four types:
