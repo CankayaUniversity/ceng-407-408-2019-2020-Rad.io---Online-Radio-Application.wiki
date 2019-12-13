@@ -69,7 +69,7 @@ In this section of the document, layout of the pages are presented in below figu
 
 ![Podcast](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/Podcasts.jpeg)
 
-* The Podcasts Page includes records of old streams or special conversations about different topics. 
+* The Podcasts Page includes records of old streams or special conversations about different topics. Users can listen with play buttons.
 
 
 **Events Page**
