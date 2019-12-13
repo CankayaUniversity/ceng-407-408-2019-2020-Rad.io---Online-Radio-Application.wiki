@@ -90,7 +90,8 @@ of subsystem design. The following table summarizes the required component desig
 Subsystem development involves writing the collection of procedures that make up a subsystem. Subsystem 
 procedures can be categorized as one of four types:
       
-![image](https://user-images.githubusercontent.com/48567842/70824801-12089700-1df4-11ea-9ffa-ffd498ce635d.png)
+![image](https://user-images.githubusercontent.com/48567842/70827676-c60d2080-1dfa-11ea-81b0-ef425811fff9.png)
+
 
 ### Initialization Procedure
 The initialization procedure is optional.If a subsystem uses an initialization procedure, the procedure name must 
