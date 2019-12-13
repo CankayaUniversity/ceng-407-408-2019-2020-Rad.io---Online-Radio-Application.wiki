@@ -82,7 +82,7 @@ Our system is working 7/24 we are proposing client-server application.
        During subsystem definition, the components listed below can be defined. These components impact various aspects 
         of subsystem design. The following table summarizes the required component designations.
     
-     ![image](https://user-images.githubusercontent.com/48567842/70824419-4b8cd280-1df3-11ea-8857-046bb2cff54e.png)
+     ![](![image](https://user-images.githubusercontent.com/48567842/70824419-4b8cd280-1df3-11ea-8857-046bb2cff54e.png))
     
     
   ## Subsystem Procedures
@@ -111,11 +111,11 @@ Our system is working 7/24 we are proposing client-server application.
       specified in the subsystem definition. However, each procedure must follow the procedure naming conventions and 
       subsystem coding rules[1].
   
-###  Main Subsystem Includes:
-      1. User Managament Subsystem
-      2. Admin Managament Subsystem
+  ### Main Subsystem Includes:
+      *  User Managament Subsystem
+      *  Admin Managament Subsystem
 
-  ## User Managament Subsystem
+## User Managament Subsystem
     This subsystem provides the facilities that covers all the user managament functionality.Main use case that comes 
     under this subsystem includes:
      
