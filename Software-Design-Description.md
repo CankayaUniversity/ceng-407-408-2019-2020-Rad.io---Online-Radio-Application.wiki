@@ -73,6 +73,63 @@ Our software controls handled by used web-framework django.
 Our system is working 7/24 we are proposing client-server application.
 
 ## Subsystem Services
+  ## Subsystem Definition:
+    * The characteristics and components of a subsystem are defined to Model 204 by the system manager during a process 
+      called subsystem definition. The defined options and components are stored in the system file CCASYS. Once a 
+      subsystem has been defined, all Dictionary users can display the options and components through Dictionary.[1]
+    
+    ### Subsystem Design Components:
+     *  During subsystem definition, the components listed below can be defined. These components impact various aspects 
+        of subsystem design. The following table summarizes the required component designations.
+    
+     ![image](https://user-images.githubusercontent.com/48567842/70824419-4b8cd280-1df3-11ea-8857-046bb2cff54e.png)
+    
+    
+  ## Subsystem Procedures
+     ### Types of subsystem procedures
+         Subsystem development involves writing the collection of procedures that make up a subsystem. Subsystem 
+         procedures can be categorized as one of four types:
+      
+       ![image](https://user-images.githubusercontent.com/48567842/70824801-12089700-1df4-11ea-9ffa-ffd498ce635d.png)
+
+     ### Initialization Procedure
+         The initialization procedure is optional.If a subsystem uses an initialization procedure, the procedure name must 
+         be specified in the subsystem definition.The initialization procedure stores instructions for tasks you need to 
+         perform each time the subsystem is initialized. An example of such a task is the initialization of a particular 
+         work file[1].
+     
+     ### Login Procedure
+         The login procedure performs the start up for each user of an application.The login procedure name must be 
+         specified in the subsystem definition.Typically, the login procedure is used to store current server table sizes 
+         in the global variable table for later reference, issue UTABLE commands to set compiler table sizes for the 
+         subsystem, and set the communication global variable to the name of the procedure that displays an initial 
+         menu[1].
+
+## Main Processing Procedure 
+      Main processing procedures perform the specific tasks of the subsystem. There can be as few or as many main 
+      processing procedures as necessary for the subsystem to perform its tasks. Main processing procedures are not 
+      specified in the subsystem definition. However, each procedure must follow the procedure naming conventions and 
+      subsystem coding rules.
+  
+###  Main Subsystem Includes:
+     * User Managament Subsystem
+     * Admin Managament Subsystem
+
+  ## User Managament Subsystem
+    This subsystem provides the facilities that covers all the user managament functionality.Main use case that comes 
+    under this subsystem includes:
+     
+     * User Registration
+     * User Login(With Spotify or normal log in)
+     * Chat With Users(Only for registered users)
+     * Listen Broadcasts(For registered users or normal users)
+     * Adding Songs to Spotify that you "like"
+  
+  ## Admin Management Subsystem
+    This subsystem provides the facilities that covers all the admin managament functionality.Main use case that comes 
+    under this subsystem includes:
+
+     * 
 
 ## Glossary
 
