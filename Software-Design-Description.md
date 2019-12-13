@@ -93,6 +93,7 @@ procedures can be categorized as one of four types:
 ![image](https://user-images.githubusercontent.com/48567842/70827676-c60d2080-1dfa-11ea-81b0-ef425811fff9.png)
 
 
+
 ### Initialization Procedure
 The initialization procedure is optional.If a subsystem uses an initialization procedure, the procedure name must 
 be specified in the subsystem definition.The initialization procedure stores instructions for tasks you need to 
