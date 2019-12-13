@@ -74,12 +74,12 @@ Our system is working 7/24 we are proposing client-server application.
 
 ## Subsystem Services
   ## Subsystem Definition:
-    * The characteristics and components of a subsystem are defined to Model 204 by the system manager during a process 
+     The characteristics and components of a subsystem are defined to Model 204 by the system manager during a process 
       called subsystem definition. The defined options and components are stored in the system file CCASYS. Once a 
       subsystem has been defined, all Dictionary users can display the options and components through Dictionary.[1]
     
     ### Subsystem Design Components:
-     *  During subsystem definition, the components listed below can be defined. These components impact various aspects 
+       During subsystem definition, the components listed below can be defined. These components impact various aspects 
         of subsystem design. The following table summarizes the required component designations.
     
      ![image](https://user-images.githubusercontent.com/48567842/70824419-4b8cd280-1df3-11ea-8857-046bb2cff54e.png)
@@ -109,11 +109,11 @@ Our system is working 7/24 we are proposing client-server application.
       Main processing procedures perform the specific tasks of the subsystem. There can be as few or as many main 
       processing procedures as necessary for the subsystem to perform its tasks. Main processing procedures are not 
       specified in the subsystem definition. However, each procedure must follow the procedure naming conventions and 
-      subsystem coding rules.
+      subsystem coding rules[1].
   
 ###  Main Subsystem Includes:
-     * User Managament Subsystem
-     * Admin Managament Subsystem
+      1. User Managament Subsystem
+      2. Admin Managament Subsystem
 
   ## User Managament Subsystem
     This subsystem provides the facilities that covers all the user managament functionality.Main use case that comes 
