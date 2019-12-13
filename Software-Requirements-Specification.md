@@ -89,59 +89,59 @@ The use-case diagram shows us the web pages that the user and radio host can acc
 ## Key use-cases
 * ### Membership Use Case:
  
-  * User Registration(Normal or with Spotify)
-  * User Agreement
-  * Login
-  * Check Information About User
-  * Login Failed
-  * Change Password
+* User Registration(Normal or with Spotify)
+* User Agreement
+* Login
+* Check Information About User
+* Login Failed
+* Change Password
 
 ### Brief Description:
-  Using this application requires an accout.If users don't have an accout they can create an account by pressing "Sign 
-  in" button.Users who want to use the Rad.io application, has to create an account to use main feature like chat with 
-  other users.
+Using this application requires an accout.If users don't have an accout they can create an account by pressing "Sign 
+in" button.Users who want to use the Rad.io application, has to create an account to use main feature like chat with 
+other users.
      
-    ### Step-By-Step Description:
+### Step-By-Step Description:
      
-     1)When users want to use Rad.io app, first they need to download from App Store or Google Play Store.Also users can
-       access Rad.io from the Web Platform.After reaching the app they can listen to broadcasts, view chat but have 
-       register to Rad.io for more features.
+1)When users want to use Rad.io app, first they need to download from App Store or Google Play Store.Also users can
+access Rad.io from the Web Platform.After reaching the app they can listen to broadcasts, view chat but have 
+register to Rad.io for more features.
      
-     2)In registration part user has to write their informations about themselves like username, e-mail, password 
-       etc.After writing e-mail , verification about registration will be sent to their e-mail address and user confirms 
-       this to continue Rad.io app.
+2)In registration part user has to write their informations about themselves like username, e-mail, password 
+etc.After writing e-mail , verification about registration will be sent to their e-mail address and user confirms 
+this to continue Rad.io app.
 
-     3)After confirmation , users can use the full features of Rad.io app like chat with other users, adding songs to 
-       Spotify account(if they entered with the Spotify registration).
+3)After confirmation , users can use the full features of Rad.io app like chat with other users, adding songs to 
+Spotify account(if they entered with the Spotify registration).
      
-     4)After registration, users can log in to the app but if they forget their password, they will be able to change 
+4)After registration, users can log in to the app but if they forget their password, they will be able to change 
        password.
   
 * ### Dashboard Use Case:
   
-  * Annoucements
-  * Survey Result
-  * Statistics
+* Annoucements
+* Survey Result
+* Statistics
 
 ### Brief Description:
-  In Dashboard, users will be able to see the statistics ,announcements about site, musics and time of 
-  broadcasts.Also they will be able to know the results of the surveys that they voted or others' vote.
+In Dashboard, users will be able to see the statistics ,announcements about site, musics and time of 
+broadcasts.Also they will be able to know the results of the surveys that they voted or others' vote.
 
   
 * ### Host Use Case:
 
-   * Log in for Admin
-   * Star/stop broadcast
-   * Change Music
-   * Ban User
-   * Create/Delete Announcement
-   * Create Survey
+* Log in for Admin
+* Star/stop broadcast
+* Change Music
+* Ban User
+* Create/Delete Announcement
+* Create Survey
 
 ### Brief Description:
-   Admin of the system has to log in to make changes like adding/deleting announcements.He/she can arrange the time for 
-   broadcast and start/stop it.In broadcats there will be a chat for users.If some of users disrespect(or worse) to other 
-   users, admin will be able to ban those users.Also during broadcast or later admin will be able to create survey for 
-   songs, etc.
+Admin of the system has to log in to make changes like adding/deleting announcements.He/she can arrange the time for 
+broadcast and start/stop it.In broadcats there will be a chat for users.If some of users disrespect(or worse) to other 
+users, admin will be able to ban those users.Also during broadcast or later admin will be able to create survey for 
+songs, etc.
 
 ## Architecture
 
