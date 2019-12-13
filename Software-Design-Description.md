@@ -131,12 +131,12 @@ under this subsystem includes:
 This subsystem provides the facilities that covers all the admin managament functionality.Main use case that comes 
 under this subsystem includes:
 
-*Admin Log in
-*Start/stop Broadcasts
-*Change Music
-*Ban User
-*Create/Delete Announcement
-*Create Survey 
+* Admin Log in
+* Start/stop Broadcasts
+* Change Music
+* Ban User
+* Create/Delete Announcement
+* Create Survey 
 
 ## Glossary
 
@@ -151,3 +151,7 @@ services: is a software distribution model in which a third-party provider hosts
 subsystems: a self-contained system within a larger system.
 
 UI: User-interface
+
+## Reference
+
+[1] https://m204wiki.rocketsoftware.com/index.php/Application_Subsystem_development#Subsystem_procedures
