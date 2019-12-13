@@ -131,7 +131,12 @@ under this subsystem includes:
 This subsystem provides the facilities that covers all the admin managament functionality.Main use case that comes 
 under this subsystem includes:
 
-* 
+*Admin Log in
+*Start/stop Broadcasts
+*Change Music
+*Ban User
+*Create/Delete Announcement
+*Create Survey 
 
 ## Glossary
 
