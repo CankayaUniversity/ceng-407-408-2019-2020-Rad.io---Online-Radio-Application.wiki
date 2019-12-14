@@ -50,7 +50,7 @@ The Rad.io system provides people a basic and functional online radio broadcasti
 
 ### Overview of User Interface
 
-In this section of the document, layout of the pages are presented in below figures. From now on unregistered users will be referred as **U-user**, unregistered user will be referred as **R-user**, users which registered with Spotify will be referred as **S-user** and ‘**users**’ word will be using for all type of users.
+In this section of the document, layout of the pages are presented in below figures. From now on unregistered users will be referred as **U-user**, registered user will be referred as **R-user**, users which registered with Spotify will be referred as **S-user** and ‘**users**’ word will be used for all type of users.
 
 **Opening Page**
 
@@ -62,7 +62,7 @@ In this section of the document, layout of the pages are presented in below figu
 
 ![Live Stream](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/Live_Stream.jpeg)
 
-* The Live Stream Page is the interface that the users will play the song with play button. All users can make contact from contact window. R-users and S-users can like or dislike options for music recommendations. Also S-users can add the song to their playlist on Spotify. There is a live chat on the main page which is active at the on air time but U-users can not write on chat, they just can read the conversation.
+* The Live Stream Page is the interface that the users will play the song with play button. All users can write a report, a statement, or ask for information by clicking on the contact button. R-users and S-users can like or dislike options for music recommendations. Also S-users can add the song to their playlist on Spotify. There is a live chat on the main page which is active at the on air time but U-users can not write on chat, they just can read the conversation.
 
 
 **Podcasts Page**
@@ -111,15 +111,15 @@ We are proposing server client application our application will run on server.
 
 ### Persistent data management
 
-In our project, for persistent data management we will use PostgreSQL which is releational database management system.
+In our project, for persistent data management we will use PostgreSQL which is relational database management system.
 
 ### Access control and security
 
-We are using builtin django authentication middleware for user authentication and authenticate decorator. We are storing passwords on database in hashed format and we are enforcing user to use difficult passwords and we are using csrf tokens in required pages to prevent from csrf attacks.
+We are using builtin Django authentication middleware for user authentication and authenticate decorator. We are storing passwords on database in hashed format and we are enforcing user to use difficult passwords and we are using csrf tokens in required pages to prevent from csrf attacks.
 
 ### Global software control
 
-Our software controls handled by used web-framework django.
+Our software controls handled by used web-framework Django.
 
 ### Boundary conditions
 
@@ -167,25 +167,25 @@ specified in the subsystem definition. However, each procedure must follow the p
 subsystem coding rules[1].
   
 ### Main Subsystem Includes:
-*  User Managament Subsystem
-*  Admin Managament Subsystem
+*  User Management Subsystem
+*  Admin Management Subsystem
 
-## User Managament Subsystem
-This subsystem provides the facilities that covers all the user managament functionality.Main use case that comes 
+## User Management Subsystem
+This subsystem provides the facilities that covers all the user management functionality.Main use case that comes 
 under this subsystem includes:
      
 * User Registration
 * User Login(With Spotify or normal log in)
-* Chat With Users(Only for registered users)
-* Listen Broadcasts(For registered users or normal users)
-* Adding Songs to Spotify that you "like"
+* Chatting With Users(Only for registered users)
+* Listening to Broadcasts(For registered users or unregistered users)
+* Adding Songs to the Spotify playlist that you "like"
   
 ## Admin Management Subsystem
 This subsystem provides the facilities that covers all the admin managament functionality.Main use case that comes 
 under this subsystem includes:
 
 * Admin Log in
-* Start/stop Broadcasts
+* Start/Stop Broadcasts
 * Change Music
 * Ban User
 * Create/Delete Announcement
@@ -204,6 +204,13 @@ services: is a software distribution model in which a third-party provider hosts
 subsystems: a self-contained system within a larger system.
 
 UI: User-interface
+
+U-users: unregistered users
+
+R-users: registered users
+
+S-users: registered users with Spotify accounts
+
 
 ## Reference
 
