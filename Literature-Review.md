@@ -36,7 +36,7 @@ Today's technology gives us a opportunity to listen to radio without any extra d
 Our application will be for mobile and web platform.In Rad.io app, users will be able to listen to live radio broadcasts and chat each other.Those are the main features for our application.Also this app will include many features ,some of them:
     
     1. Membership:
-        * Users have to log in this app to listen to broadcasts and chat with other users.
+        * Users have to log in to chat with other users.
     
     2. Live Surveys:
         * Users can vote the songs.
