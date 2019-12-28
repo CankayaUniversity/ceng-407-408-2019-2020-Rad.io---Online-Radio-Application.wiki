@@ -1,1 +1,1 @@
-[Rad.io Project Report](ProjectReport/RADIO_REPORT.pdf)
+[Rad.io Project Report](https://github.com/CankayaUniversity/ceng-407-408-2019-2020-Rad.io---Online-Radio-Application/blob/master/ProjectReport/RADIO_REPORT.pdf)
